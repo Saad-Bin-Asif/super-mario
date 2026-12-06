@@ -74,6 +74,3 @@ nasm -f bin main.asm -o ../MARIO.COM
 | 🟧 2 | Graphics and rendering | `graphics.asm`, `main.asm` (palette, sprites) | **Umer** |
 | 🟩 3 | Gameplay logic | `player.asm`, `collis.asm`, `enemies.asm`, `level.asm`, `main.asm` (effects, score) | **Ahmed** |
 
-## 🙏 Acknowledgements
-
-The module headers in the source files credit **Mahad** and **Hassan** for the original module assignments of this codebase.
