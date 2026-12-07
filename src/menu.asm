@@ -2,7 +2,7 @@
 ; MENU NAVIGATION AND GAME-STATE SCREENS
 ; Extracted unchanged from main.asm, level.asm and graphics.asm.
 ; =========================================================================
-; TEAM OWNERSHIP (Project Guide): Mahad - Module 14 (title, pause, win and game-over state/screens).
+
 
 ; Name: update_title_state
 ; Purpose: Handle main-menu and controls input.

@@ -2,8 +2,8 @@
 ; data.asm - constants, shared data tables and runtime variables
 ; Included from main.asm. No code and no ORG in this file.
 ; =========================================================================
-; TEAM OWNERSHIP (Project Guide): Shared constants/data supporting the assigned modules;
-; Mahad - Module 3 (level map/tile data); other runtime data is shared by the engine modules.
+
+
 
 ; -------------------------------------------------------------------------
 ; SYSTEM & DISPLAY CONSTANTS

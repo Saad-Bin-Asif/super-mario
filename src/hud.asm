@@ -2,7 +2,6 @@
 ; HUD DRAWING AND DISPLAY HELPERS
 ; Extracted unchanged from graphics.asm.
 ; =========================================================================
-; TEAM OWNERSHIP (Project Guide): Hassan - Module 13 (score, coins, timer and HUD rendering).
 
 ; Name: draw_hud
 ; Purpose: Draw score, coins, world, time, and lives.

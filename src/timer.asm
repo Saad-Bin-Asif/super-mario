@@ -2,7 +2,6 @@
 ; timer.asm - PIT timer (24 Hz) install/restore, timer IRQ, frame sync
 ; Included from main.asm. No code outside procedures, no ORG in this file.
 ; =========================================================================
-; TEAM OWNERSHIP (Project Guide): Hassan - Module 8 (timer interrupt and frame timing).
 
 ; Name: install_timer
 ; Purpose: Configure the PIT for game ticks and install IRQ0 handling.

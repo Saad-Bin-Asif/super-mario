@@ -2,7 +2,7 @@
 ; keyboard.asm - keyboard IRQ1 install/restore, key IRQ, edge-key clear
 ; Included from main.asm. No code outside procedures, no ORG in this file.
 ; =========================================================================
-; TEAM OWNERSHIP (Project Guide): Hassan - Module 7 (keyboard interrupt handler and key flags).
+
 
 ; Name: install_keyboard
 ; Purpose: Install the IRQ1 handler and save the original vector.
